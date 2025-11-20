@@ -1,0 +1,12 @@
+.img {
+ width: 200px;
+ margin: 10px 10px;
+ object-fit: none;
+}
+
+.projectList {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 1200px;
+}
